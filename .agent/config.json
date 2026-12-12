@@ -1,5 +1,6 @@
 {
   "version": 1,
   "artifactLanguage": "zh-CN",
-  "moduleConcurrency": "on"
+  "moduleConcurrency": "on",
+  "workflow": "lite"
 }
