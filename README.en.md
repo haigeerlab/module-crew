@@ -1,5 +1,7 @@
 # module-crew
 
+> **⚠️ This repository is formally archived and frozen** (local Claude / Codex have been uninstalled and the compatibility lock with `spec-guard` has been lifted). It is preserved for historical reference only and is no longer part of active workflows; multi-module parallel development is now replaced by each host's native capabilities and `WORKFLOW-LITE`.
+
 A plugin that lets several Claude Code or Codex desktop sessions **develop several modules of one project in parallel**.
 
 [中文](README.md) | English
