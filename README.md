@@ -1,5 +1,7 @@
 # module-crew
 
+> **⚠️ 本仓库已正式归档冻结**（本机 Claude / Codex 已卸载，与 `spec-guard` 兼容锁已解除），仅作历史留档与参考，不再接入活跃工作流；当前多模块并行研发已由各宿主原生能力及 `WORKFLOW-LITE` 替代。
+
 让多个 Claude Code 或 Codex 桌面版会话在同一个项目里**并行开发多个模块**的插件。
 
 中文 | [English](README.en.md)

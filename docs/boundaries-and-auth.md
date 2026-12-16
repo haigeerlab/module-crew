@@ -1,5 +1,7 @@
 # module-crew 自动驾驶长期授权与职责边界
 
+> **⚠️ 本仓库已正式归档冻结**（本机 Claude / Codex 已卸载，与 `spec-guard` 兼容锁已解除），仅作历史留档与参考，不再接入活跃工作流；当前多模块并行研发已由各宿主原生能力及 `WORKFLOW-LITE` 替代。
+
 > 原置于 `AGENTS.md` / `CLAUDE.md` 共享段，现统一外移至本文件以保持指令精简。
 
 ## 现行轻量流口径（WORKFLOW-LITE，2026-12-09 生效）
@@ -80,6 +82,9 @@
 - Codex 代批（review codex 系列：Spec、Plan 由 Codex 审过就放行）：依附的 S101 已被用户停掉；冻结期间只修缺陷，不加功能；用户重新决定启用接管 Spec、Plan 时再议。新流程技术方案交第二审查者那部分不在冻结范围内。
 
 ### 5. 和邻居的接口
+
+> **归档停用注记**：以下历史接口清单仅作留档；与 `autopilot-hub` `firstStage` 及 `agent-relay` 已下线 `collaboration-ops` 的历史联动均已随本仓库归档而停止，不再具有运行时依赖。
+
 - 提供给 autopilot-hub：合并第一段出口 firstStage（版本见 interface.json）。
 - 使用 spec-guard 的：/map 的 JSON 视图（能力图、阶段、里程碑停点、新流程标记）、gateTick、scopeCheck、declaredScope、reviewMark、regressionView、checkoutRole、moduleConcurrency、scopeOverlap、takeoverNarrow、项目配置里的接管档位。
 - 使用 delegate 的：run 的能力标记与结果行（额度外包），review 的 Codex 审查（只给冻结中的 Codex 代批用）。
